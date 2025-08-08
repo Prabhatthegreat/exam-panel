@@ -1,0 +1,73 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    background-color: #F3E2D4;
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+    background-color: red;
+    padding-top: 5px;
+}
+.navbar nav ul li{
+    display: inline-block;
+}
+.navbar nav ul li .nav{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 5px 7px;
+}
+
+.navbar nav ul li .nav:hover{
+    background-color: #fff;
+    color: red;
+}
+#navbar{
+    height: 60px;
+    background-color: #000;
+    padding-top: 17px;
+}
+#navbar nav ul li{
+    display: inline-block;
+}
+#navbar nav ul li .adminnav{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 5px 7px;
+}
+.btn{
+    display: block;
+    float: right;
+    margin-top: 7px;
+}
+.btn button{
+    border: none;
+    padding: 1px 15px 3px 15px;
+}
+#btn{
+    display: none;
+}
+.form{
+    height: auto;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-top: 5%;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    border-top: 3px solid red;
+}
+
+.form input[type="text"]{
+    height: 47px;
+}
+
+@media(max-width:600px){
+    #btn{
+        display: block;
+    }
+    #navbar{
+        display: none;
+    }
+}
